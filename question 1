@@ -1,0 +1,27 @@
+% Given vector
+P1 = [3; 7; 0];
+
+% Rotation angle in degrees
+theta = 30;
+theta_rad = deg2rad(theta);
+
+% Rotation matrix about Z-axis
+Rz = [cos(theta_rad) -sin(theta_rad) 0;
+      sin(theta_rad)  cos(theta_rad) 0;
+      0               0              1];
+
+% Apply rotation
+P_rot = Rz * P1;
+
+% Translation vector
+T = [10; 5; 0];
+
+% Final transformed point
+P2 = P_rot + T;
+
+disp('Final point P2 = ');
+disp(P2);
+Final point P2 = 
+    9.0981
+   12.5622
+         0
